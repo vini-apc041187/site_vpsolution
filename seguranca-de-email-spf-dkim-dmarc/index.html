@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Segurança de e-mail: configuração de SPF, DKIM e DMARC | VP Solution</title>
+<meta name="description" content="Configuração e monitoramento de SPF, DKIM e DMARC para impedir que golpistas usem o domínio da sua empresa e para melhorar a entrega dos seus e-mails.">
+<link rel="canonical" href="https://www.vpsolution.com.br/seguranca-de-email-spf-dkim-dmarc/">
+<meta property="og:title" content="Segurança de e-mail: configuração de SPF, DKIM e DMARC | VP Solution">
+<meta property="og:description" content="Configuração e monitoramento de SPF, DKIM e DMARC para impedir que golpistas usem o domínio da sua empresa e para melhorar a entrega dos seus e-mails.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.vpsolution.com.br/seguranca-de-email-spf-dkim-dmarc/">
+<meta property="og:site_name" content="VP Solution">
+<meta property="og:image" content="https://www.vpsolution.com.br/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VP Solution: consultoria em cibersegurança, vCISO e segurança de e-mail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B93B0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://www.vpsolution.com.br/#empresa", "name": "VP Solution", "sameAs": ["https://www.instagram.com/vpsolution_oficial/"], "url": "https://www.vpsolution.com.br/", "logo": "https://www.vpsolution.com.br/img/logo.jpg", "image": "https://www.vpsolution.com.br/img/logo.jpg", "email": "contato@vpsolution.com.br", "telephone": "+5511920180078", "address": {"@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR"}, "areaServed": {"@type": "Country", "name": "Brasil"}}, {"@type": "Service", "name": "Segurança de e-mail: SPF, DKIM e DMARC", "serviceType": "Segurança de e-mail: SPF, DKIM e DMARC", "description": "Configuração e monitoramento de SPF, DKIM e DMARC para impedir que golpistas usem o domínio da sua empresa e para melhorar a entrega dos seus e-mails.", "url": "https://www.vpsolution.com.br/seguranca-de-email-spf-dkim-dmarc/", "provider": {"@id": "https://www.vpsolution.com.br/#empresa"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "inLanguage": "pt-BR"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.vpsolution.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Segurança de e-mail", "item": "https://www.vpsolution.com.br/seguranca-de-email-spf-dkim-dmarc/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto tempo leva para configurar o DMARC?", "acceptedAnswer": {"@type": "Answer", "text": "SPF e DKIM costumam ser ajustados em poucos dias. O DMARC é levado à política de rejeição aos poucos, normalmente ao longo de algumas semanas, conforme os relatórios mostram que todos os envios legítimos estão autenticados."}}, {"@type": "Question", "name": "Configurar DMARC pode bloquear meus e-mails?", "acceptedAnswer": {"@type": "Answer", "text": "Se feito de uma vez, pode. Por isso começamos em modo de monitoramento e só endurecemos a política depois de confirmar que todos os serviços legítimos estão configurados."}}, {"@type": "Question", "name": "Uso Microsoft 365 ou Google Workspace. Já estou protegido?", "acceptedAnswer": {"@type": "Answer", "text": "Não necessariamente. Essas plataformas oferecem os recursos, mas SPF, DKIM e DMARC precisam ser configurados no DNS do domínio e ajustados para todos os outros serviços que enviam e-mail pela empresa."}}, {"@type": "Question", "name": "Como sei se meu domínio está vulnerável?", "acceptedAnswer": {"@type": "Answer", "text": "Uma verificação dos registros DNS mostra rapidamente se SPF, DKIM e DMARC existem e se estão corretos. Podemos fazer essa análise inicial com você."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="brand" href="/" aria-label="VP Solution, página inicial"><img src="/img/logo-84.jpg" width="42" height="42" alt="Logotipo VP Solution"><span>VP Solution</span></a>
+<nav aria-label="Principal">
+<a href="/">Início</a>
+<a href="/vciso/">vCISO</a>
+<a href="/seguranca-de-email-spf-dkim-dmarc/" aria-current="page">Segurança de e-mail</a>
+<a class="btn" href="#contato">Fale conosco</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="hero page-hero">
+<div class="wrap" style="text-align:left;justify-items:start">
+<div>
+<p class="crumbs"><a href="/">Início</a> › Segurança de e-mail</p>
+<h1>Segurança de e-mail com SPF, DKIM e DMARC</h1>
+<p style="margin:0 0 30px">Impeça que golpistas enviem e-mails em nome da sua empresa e faça suas mensagens chegarem à caixa de entrada, não ao spam.</p>
+<div class="cta" style="justify-content:flex-start"><a class="btn" href="#contato">Agendar uma conversa</a><a class="btn alt" href="#o-que-inclui">O que está incluído</a></div>
+</div>
+</div>
+</div>
+
+<section>
+<div class="wrap prose">
+<h2>Por que proteger o domínio de e-mail</h2>
+<p>Sem as configurações corretas, qualquer pessoa pode enviar uma mensagem que parece vir do e-mail da sua empresa. É assim que acontecem muitos golpes de <strong>boleto falso</strong>, pedidos de pagamento e phishing contra clientes e fornecedores. Além disso, o Google e a Microsoft passaram a exigir autenticação de e-mail de quem envia mensagens em volume, e domínios sem SPF, DKIM e DMARC tendem a cair no spam.</p>
+<h2>O que são SPF, DKIM e DMARC</h2>
+<ul>
+<li><strong>SPF</strong>: lista quais servidores têm permissão para enviar e-mails em nome do seu domínio.</li>
+<li><strong>DKIM</strong>: adiciona uma assinatura digital às mensagens, provando que não foram alteradas no caminho.</li>
+<li><strong>DMARC</strong>: diz aos provedores o que fazer com e-mails que falham nas verificações (monitorar, mandar para o spam ou rejeitar) e envia relatórios sobre quem está usando o seu domínio.</li>
+</ul>
+<h2>Como fazemos sem interromper seus envios</h2>
+<p>A implantação é feita em etapas. Primeiro mapeamos todos os serviços que enviam e-mail pela empresa (Microsoft 365, Google Workspace, sistemas de nota fiscal, marketing, CRM). Depois ativamos o DMARC em modo de monitoramento, analisamos os relatórios e só então avançamos para as políticas de quarentena e rejeição, sem bloquear mensagens legítimas.</p>
+</div>
+</section>
+
+<section id="o-que-inclui" class="band">
+<div class="wrap">
+<h2>O que está incluído</h2>
+<p class="lead">Do diagnóstico ao monitoramento contínuo do seu domínio.</p>
+<div class="cards">
+<div class="card"><h3>Diagnóstico do domínio</h3><p>Verificação dos registros DNS atuais e dos serviços que enviam e-mail em nome da empresa.</p></div>
+<div class="card"><h3>Configuração de SPF e DKIM</h3><p>Ajuste dos registros para todos os remetentes legítimos, dentro dos limites técnicos do SPF.</p></div>
+<div class="card"><h3>Implantação gradual do DMARC</h3><p>Evolução de p=none para quarentena e rejeição, acompanhando os relatórios a cada etapa.</p></div>
+<div class="card"><h3>Leitura dos relatórios DMARC</h3><p>Análise de quem está enviando e-mails com o seu domínio e identificação de tentativas de falsificação.</p></div>
+<div class="card"><h3>Melhora na entregabilidade</h3><p>Mensagens autenticadas têm mais chance de chegar à caixa de entrada dos clientes.</p></div>
+<div class="card"><h3>Orientação para BIMI</h3><p>Quando fizer sentido, orientação para exibir o logo da marca nas caixas de entrada compatíveis.</p></div>
+</div>
+</div>
+</section>
+
+<section class="faq">
+<div class="wrap prose">
+<h2>Perguntas frequentes sobre SPF, DKIM e DMARC</h2>
+<details><summary>Quanto tempo leva para configurar o DMARC?</summary><p>SPF e DKIM costumam ser ajustados em poucos dias. O DMARC é levado à política de rejeição aos poucos, normalmente ao longo de algumas semanas, conforme os relatórios mostram que todos os envios legítimos estão autenticados.</p></details>
+<details><summary>Configurar DMARC pode bloquear meus e-mails?</summary><p>Se feito de uma vez, pode. Por isso começamos em modo de monitoramento e só endurecemos a política depois de confirmar que todos os serviços legítimos estão configurados.</p></details>
+<details><summary>Uso Microsoft 365 ou Google Workspace. Já estou protegido?</summary><p>Não necessariamente. Essas plataformas oferecem os recursos, mas SPF, DKIM e DMARC precisam ser configurados no DNS do domínio e ajustados para todos os outros serviços que enviam e-mail pela empresa.</p></details>
+<details><summary>Como sei se meu domínio está vulnerável?</summary><p>Uma verificação dos registros DNS mostra rapidamente se SPF, DKIM e DMARC existem e se estão corretos. Podemos fazer essa análise inicial com você.</p></details>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Outros serviços</h2>
+<div class="related">
+<a href="/vciso/">vCISO</a>
+</div>
+</div>
+</section>
+</main>
+
+<section id="contato" class="contact">
+<div class="wrap">
+<h2>Seu domínio está protegido?</h2>
+<p class="lead">Envie o domínio da sua empresa e receba uma análise inicial de SPF, DKIM e DMARC.</p>
+<div class="channels">
+<a class="btn" href="https://wa.me/5511920180078" rel="noopener">Falar no WhatsApp</a>
+<a class="btn" href="mailto:contato@vpsolution.com.br">Enviar e-mail</a>
+</div>
+<p id="aviso">WhatsApp: +55 11 92018-0078 · E-mail: contato@vpsolution.com.br</p>
+</div>
+</section>
+<footer>
+<div class="wrap"><span>© <span id="ano">2026</span> VP Solution. Todos os direitos reservados. São Paulo, Brasil</span>
+<nav aria-label="Serviços">
+<a href="https://www.instagram.com/vpsolution_oficial/" rel="noopener me">Instagram</a>
+<a href="/vciso/">vCISO</a>
+<a href="/seguranca-de-email-spf-dkim-dmarc/">Segurança de e-mail</a>
+</nav></div>
+</footer>
+
+<a class="wa on" href="https://wa.me/5511920180078" aria-label="Falar pelo WhatsApp" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.400-.4.500c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg></a>
+<script>document.getElementById("ano").textContent=new Date().getFullYear();</script>
+</body>
+</html>

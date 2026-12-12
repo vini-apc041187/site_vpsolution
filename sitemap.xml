@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.vpsolution.com.br/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://www.vpsolution.com.br/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://www.vpsolution.com.br/vciso/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://www.vpsolution.com.br/seguranca-de-email-spf-dkim-dmarc/</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>
