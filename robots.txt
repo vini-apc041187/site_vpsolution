@@ -28,4 +28,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://www.vpsolution.com.br/sitemap.xml
+Sitemap: https://vpsolution.com.br/sitemap.xml
