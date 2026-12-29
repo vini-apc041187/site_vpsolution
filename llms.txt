@@ -6,6 +6,7 @@
 
 - [vCISO (CISO como serviço)](https://vpsolution.com.br/vciso/): liderança de segurança da informação sob demanda, com diagnóstico de riscos, plano de ação priorizado, políticas de segurança e acompanhamento periódico, sem o custo de um executivo em tempo integral.
 - [Segurança de e-mail: SPF, DKIM e DMARC](https://vpsolution.com.br/seguranca-de-email-spf-dkim-dmarc/): configuração e monitoramento de SPF, DKIM e DMARC para impedir que golpistas usem o domínio da empresa e para melhorar a entrega dos e-mails, com implantação gradual do DMARC sem bloquear envios legítimos.
+- [Sites profissionais](https://vpsolution.com.br/sites-profissionais/): criação de sites para profissionais e pequenos negócios, com domínio por 1 ano, hospedagem, botão de WhatsApp e layout para celular e computador.
 
 ## Para quem
 
